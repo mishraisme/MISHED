@@ -9,3 +9,13 @@
 
 # Editor settings
 .vscode/
+
+# Local runtime and cache
+.cache/
+.codex/
+__pycache__/
+*.pyc
+
+# Python environments
+venv/
+.venv/

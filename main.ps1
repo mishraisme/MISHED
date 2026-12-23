@@ -107,13 +107,13 @@ $MishedCommands = [ordered]@{
     "back"    = "     -Moves up one directory"
     "about" = "     -Displays MISHED information"
     "files" = "     -List files and folders"
-    "mcd" = "Change the current directory"
-    "lost" = "Show the current directory"
-    "mread" = "Read a text file in the terminal"
-    "mnew" = "Create a new file"
-    "mdelete" = "Delete a file with confirmation"
-    "mfolder" = "Create a new folder"
-    "clients" = "Open the MISHED client environment"
+    "mcd" = "     -Change the current directory"
+    "lost" = "     -Show the current directory"
+    "mread" = "     -Read a text file in the terminal"
+    "mnew" = "     -Create a new file"
+    "mdelete" = "     -Delete a file with confirmation"
+    "mfolder" = "     -Create a new folder"
+    "clients" = "     -Open the MISHED client environment (REQUIRES A FIRECRAWL API KEY)"
 }    
 Set-Alias folder mfolder
 Set-Alias home mhome
@@ -434,3 +434,6 @@ function mgoogle {
         }
     }
 }
+
+Write-Host ""
+Write-Host "MISHED commands loaded." -ForegroundColor Green
